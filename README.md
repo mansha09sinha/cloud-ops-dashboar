@@ -48,5 +48,4 @@ To provide a safe, realistic environment for beginners to learn:
 4. **Open Browser**:
    Navigate to `http://localhost:5173` to use the dashboard.
 
-## Why this fits a Fresher Role
-This dashboard strips away complex DevOps tooling (Kubernetes, Terraform) to focus on the **process**—which is what 90% of a fresher's job is about: Monitoring, Logging, and Escalating.
+
